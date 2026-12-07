@@ -1,0 +1,1 @@
+cstr/hft-transformer-GGUF hft-transformer-q8_0 17d72a2429f10579d590ae66b7db4985886c89be 102107cf10e867afb2358f242d77d2f38d135833b5d4a2aeac61b421c855f2e6
