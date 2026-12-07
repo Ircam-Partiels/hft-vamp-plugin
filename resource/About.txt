@@ -1,0 +1,8 @@
+The hFT-Transformer plugin is an implementation of the hFT-Transformer piano transcription model developed by Sony as a Vamp plugin. It generates the notes with their pitch (in Hz), their duration, their MIDI note and their velocity, split into monophonic voices (when two notes overlap, the lower note is in a lower voice). The audio stream is analyzed as it is received, by windows of 2.048 seconds, with exactly the same result as the analysis of the whole stream.
+
+- hFT-Transformer Vamp plug-in by Pierre Guillot at Ircam (https://www.ircam.fr/)
+- hFT-Transformer model by Keisuke Toyama, Taketo Akama, Yukara Ikemiya, Yuhta Takida, Wei-Hsiang Liao and Yuki Mitsufuji, Sony (https://github.com/sony/hFT-Transformer)
+- Implementation of hFT-Transformer with ggml by CrispASR (https://github.com/CrispStrobe/CrispASR)
+- Vamp by the Centre for Digital Music, Queen Mary, University of London (www.vamp-plugins.org)
+
+The hFT-Transformer Vamp plug-in is distributed under the MIT License. The weights of the hFT-Transformer model are distributed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (non-commercial use only), its code, CrispASR and ggml are distributed under the MIT License. The third-party notices and licenses are in the Resources/licenses folder of the plugin bundle.

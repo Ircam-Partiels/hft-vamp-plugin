@@ -1,0 +1,5 @@
+- Version 1.0.0: First release of the hFT-Transformer plugin
+  - Piano transcription with the hFT-Transformer model (Q8_0)
+  - Notes with their pitch in Hz, with the MIDI note (with the names of the notes) and the velocity as extra outputs
+  - Notes split into monophonic voices (the number of voices is controlled by the host)
+  - Analysis of the audio stream as it is received, by windows of 2.048 seconds, with exactly the same result as the analysis of the whole stream
